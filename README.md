@@ -5,7 +5,7 @@
 
 # Hi, I’m uuutto <img src="./assets/coffee.svg" width="34" alt="">
 
-我做 Windows 应用，让看视频、聊语音更顺手。 &nbsp; [English&nbsp;↗](./README.en.md)
+我做 Windows 桌面工具，也用代码给插画加一点动感。 &nbsp; [English&nbsp;↗](./README.en.md)
 
 ## <img src="./assets/spark.svg" width="21" alt=""> Selected works
 
@@ -22,6 +22,21 @@
       <p><strong><a href="https://github.com/uuutto/type2voice-discord">Type2Voice</a></strong> &nbsp;<a href="https://github.com/uuutto/type2voice-discord/releases/latest"><sub>↓&nbsp;下载</sub></a></p>
       <p>在 Discord 语音频道打字发言。输入中文，按 <kbd>Enter</kbd> 播给队友听。</p>
       <sub>C# · .NET 10 · TTS</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="middle">
+      <a href="https://uuutto.github.io/animate-still/#how">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/uuutto/animate-still/main/docs/assets/cover.jpg">
+          <img src="https://raw.githubusercontent.com/uuutto/animate-still/main/docs/assets/harbor-loop.webp" width="100%" alt="港湾夜雨，窗外落雨，杯口升起热气">
+        </picture>
+      </a>
+    </td>
+    <td width="50%" valign="middle">
+      <p><strong><a href="https://github.com/uuutto/animate-still">animate-still</a></strong> &nbsp;<a href="https://uuutto.github.io/animate-still/"><sub>交互教程 ↗</sub></a></p>
+      <p>把单张插画做成局部循环动画。对照《港湾夜雨》的原图、遮罩和成片，试着调小雨量。</p>
+      <sub>Codex · Python · FFmpeg</sub>
     </td>
   </tr>
 </table>
